@@ -1,0 +1,47 @@
+# Code Owners
+
+# Global owners
+* @RasimAghayev
+
+# Documentation
+/docs/ @RasimAghayev
+README.md @RasimAghayev
+CONTRIBUTING.md @RasimAghayev
+CODE_OF_CONDUCT.md @RasimAghayev
+SECURITY.md @RasimAghayev
+SUPPORT.md @RasimAghayev
+CHANGELOG.md @RasimAghayev
+LICENSE @RasimAghayev
+ACCESSIBILITY.md @RasimAghayev
+
+# Configuration
+.github/ @RasimAghayev
+.gitignore @RasimAghayev
+.gitlab-ci.yml @RasimAghayev
+Makefile @RasimAghayev
+
+# Core template
+templates/ @RasimAghayev
+
+# Stack-specific
+/templates/go-payments/ @RasimAghayev
+/templates/java-payments/ @RasimAghayev
+/templates/python-payments/ @RasimAghayev
+/templates/node-payments/ @RasimAghayev
+/templates/rust-payments/ @RasimAghayev
+
+# Infrastructure
+/kubernetes/ @RasimAghayev
+/docker/ @RasimAghayev
+
+# CI/CD
+.github/workflows/ @RasimAghayev
+
+# Security - require review from security team
+SECURITY.md @RasimAghayev
+.github/dependabot.yml @RasimAghayev
+/templates/*/src/**/payments/** @RasimAghayev
+/templates/*/src/**/webhooks/** @RasimAghayev
+/templates/*/src/**/security/** @RasimAghayev
+/templates/*/src/**/crypto/** @RasimAghayev
+/templates/*/src/**/compliance/** @RasimAghayev
