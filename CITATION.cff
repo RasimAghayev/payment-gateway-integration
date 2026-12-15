@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "payment-gateway-integration"
+abstract: "Production-ready multi-stack payment gateway integration template. Supports Go, Java, Python, Node.js, and Rust with Stripe, PayPal, Adyen, Braintree, 3D Secure 2, PCI DSS SAQ-A, idempotency, webhooks, Docker, Kubernetes, Helm, and CI/CD built-in."
+type: software
+authors:
+  - family-names: "Aghayev"
+    given-names: "Rasim"
+repository-code: "https://github.com/RasimAghayev/payment-gateway-integration"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-15"
+keywords: []
